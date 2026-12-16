@@ -1,5 +1,5 @@
 {
-    "updatedAt": 1797293780644,
+    "updatedAt": 1797385859713,
     "count": 103,
     "videos": [
         {
@@ -76,7 +76,7 @@
                 "likeCount": "56",
                 "commentCount": "6",
                 "favoriteCount": "0",
-                "popularity": 3310.403671004407,
+                "popularity": 3310.575611565221,
                 "trend": 999,
                 "gain": 0
             }
@@ -124,7 +124,7 @@
                 "likeCount": "39",
                 "commentCount": "0",
                 "favoriteCount": "0",
-                "popularity": 4441.834699449497,
+                "popularity": 4441.954443768635,
                 "trend": 999,
                 "gain": 3
             }
@@ -174,7 +174,7 @@
                 "likeCount": "1",
                 "commentCount": "0",
                 "favoriteCount": "0",
-                "popularity": 70.43935126793583,
+                "popularity": 70.44242163509323,
                 "trend": 1006,
                 "gain": 10
             }
@@ -224,7 +224,7 @@
                 "likeCount": "1",
                 "commentCount": "0",
                 "favoriteCount": "0",
-                "popularity": 84.43935126793583,
+                "popularity": 84.44242163509323,
                 "trend": 1008,
                 "gain": 8
             }
@@ -275,7 +275,7 @@
                 "likeCount": "2",
                 "commentCount": "1",
                 "favoriteCount": "0",
-                "popularity": 223.47870253587166,
+                "popularity": 223.48484327018647,
                 "trend": 1012,
                 "gain": 19
             }
@@ -336,13 +336,13 @@
             ],
             "duration": 306,
             "statistics": {
-                "viewCount": "18037",
+                "viewCount": "18057",
                 "likeCount": "295",
                 "commentCount": "27",
                 "favoriteCount": "0",
-                "popularity": 18744.00862404107,
-                "trend": 998,
-                "gain": 7
+                "popularity": 18758.914382352505,
+                "trend": 997,
+                "gain": 6
             }
         },
         {
@@ -395,7 +395,7 @@
                 "likeCount": "64",
                 "commentCount": "0",
                 "favoriteCount": "0",
-                "popularity": 4454.9184811478935,
+                "popularity": 4455.114984645967,
                 "trend": 999,
                 "gain": 0
             }
@@ -448,7 +448,7 @@
                 "likeCount": "8",
                 "commentCount": "0",
                 "favoriteCount": "0",
-                "popularity": 616.0148101434867,
+                "popularity": 616.0393730807458,
                 "trend": 999,
                 "gain": 1
             }
@@ -492,11 +492,11 @@
             ],
             "duration": 205,
             "statistics": {
-                "viewCount": "8874",
+                "viewCount": "8880",
                 "likeCount": "118",
                 "commentCount": "0",
                 "favoriteCount": "0",
-                "popularity": 8659.043449616427,
+                "popularity": 8663.605752941003,
                 "trend": 997,
                 "gain": 6
             }
@@ -540,7 +540,7 @@
                 "likeCount": "28",
                 "commentCount": "3",
                 "favoriteCount": "0",
-                "popularity": 2136.1018355022034,
+                "popularity": 2136.1878057826107,
                 "trend": 1000,
                 "gain": 1
             }
@@ -592,8 +592,8 @@
                 "likeCount": "25",
                 "commentCount": "0",
                 "favoriteCount": "0",
-                "popularity": 2430.1837816983957,
-                "trend": 997,
+                "popularity": 2430.2605408773306,
+                "trend": 996,
                 "gain": 1
             }
         },
@@ -642,12 +642,12 @@
             "duration": 351,
             "statistics": {
                 "viewCount": "2261",
-                "likeCount": "24",
+                "likeCount": "25",
                 "commentCount": "0",
                 "favoriteCount": "0",
-                "popularity": 2080.4444304304598,
-                "trend": 998,
-                "gain": 3
+                "popularity": 2101.2605408773306,
+                "trend": 1009,
+                "gain": 13
             }
         },
         {
@@ -695,12 +695,12 @@
             ],
             "duration": 568,
             "statistics": {
-                "viewCount": "7523",
+                "viewCount": "7525",
                 "likeCount": "163",
                 "commentCount": "17",
                 "favoriteCount": "0",
-                "popularity": 8646.614256673542,
-                "trend": 1003,
+                "popularity": 8648.514726520198,
+                "trend": 1002,
                 "gain": 4
             }
         },
@@ -739,11 +739,11 @@
             "tags": [],
             "duration": 3787,
             "statistics": {
-                "viewCount": "126347",
+                "viewCount": "126385",
                 "likeCount": "2900",
                 "commentCount": "97",
                 "favoriteCount": "0",
-                "popularity": 148587.01867701393,
+                "popularity": 148622.52274177037,
                 "trend": 1001,
                 "gain": 4
             }
@@ -803,11 +803,11 @@
             ],
             "duration": 258,
             "statistics": {
-                "viewCount": "45189",
+                "viewCount": "45200",
                 "likeCount": "1101",
                 "commentCount": "100",
                 "favoriteCount": "0",
-                "popularity": 54466.325745997354,
+                "popularity": 54477.40622023765,
                 "trend": 998,
                 "gain": 2
             }
@@ -867,11 +867,11 @@
             ],
             "duration": 176,
             "statistics": {
-                "viewCount": "297178",
-                "likeCount": "9348",
+                "viewCount": "297248",
+                "likeCount": "9350",
                 "commentCount": "139",
                 "favoriteCount": "0",
-                "popularity": 401896.05565266416,
+                "popularity": 402015.2422881217,
                 "trend": 1000,
                 "gain": 2
             }
@@ -919,7 +919,7 @@
                 "likeCount": "12",
                 "commentCount": "0",
                 "favoriteCount": "0",
-                "popularity": 1195.27221521523,
+                "popularity": 1195.3090596211189,
                 "trend": 1000,
                 "gain": 0
             }
@@ -963,13 +963,13 @@
             ],
             "duration": 264,
             "statistics": {
-                "viewCount": "457",
+                "viewCount": "458",
                 "likeCount": "5",
                 "commentCount": "0",
                 "favoriteCount": "0",
-                "popularity": 423.59675633967913,
-                "trend": 1008,
-                "gain": 8
+                "popularity": 424.31210817546616,
+                "trend": 1009,
+                "gain": 9
             }
         },
         {
@@ -1021,7 +1021,7 @@
                 "likeCount": "478",
                 "commentCount": "80",
                 "favoriteCount": "0",
-                "popularity": 15565.20990607333,
+                "popularity": 15566.677541574567,
                 "trend": 998,
                 "gain": -2
             }
@@ -1090,7 +1090,7 @@
                 "likeCount": "409",
                 "commentCount": "19",
                 "favoriteCount": "0",
-                "popularity": 27006.494668585758,
+                "popularity": 27007.750448753133,
                 "trend": 1001,
                 "gain": 1
             }
@@ -1137,11 +1137,11 @@
             ],
             "duration": 251,
             "statistics": {
-                "viewCount": "39966",
+                "viewCount": "39973",
                 "likeCount": "495",
                 "commentCount": "5",
                 "favoriteCount": "0",
-                "popularity": 38242.178877628234,
+                "popularity": 38248.59870937115,
                 "trend": 1000,
                 "gain": 3
             }
@@ -1187,13 +1187,13 @@
             ],
             "duration": 384,
             "statistics": {
-                "viewCount": "768",
+                "viewCount": "769",
                 "likeCount": "16",
                 "commentCount": "0",
                 "favoriteCount": "0",
-                "popularity": 869.4296202869733,
-                "trend": 998,
-                "gain": 2
+                "popularity": 870.1787461614917,
+                "trend": 999,
+                "gain": 3
             }
         },
         {
@@ -1234,13 +1234,13 @@
             ],
             "duration": 523,
             "statistics": {
-                "viewCount": "1330",
+                "viewCount": "1332",
                 "likeCount": "26",
                 "commentCount": "0",
                 "favoriteCount": "0",
-                "popularity": 1470.2231329663318,
-                "trend": 999,
-                "gain": 1
+                "popularity": 1471.7029625124242,
+                "trend": 1000,
+                "gain": 2
             }
         },
         {
@@ -1286,7 +1286,7 @@
                 "likeCount": "4",
                 "commentCount": "0",
                 "favoriteCount": "0",
-                "popularity": 444.15740507174337,
+                "popularity": 444.16968654037294,
                 "trend": 1000,
                 "gain": 0
             }
@@ -1319,12 +1319,12 @@
             ],
             "duration": 1411,
             "statistics": {
-                "viewCount": "73507",
-                "likeCount": "1971",
+                "viewCount": "73537",
+                "likeCount": "1973",
                 "commentCount": "56",
                 "favoriteCount": "0",
-                "popularity": 92332.16134910153,
-                "trend": 999,
+                "popularity": 92400.69788603895,
+                "trend": 1000,
                 "gain": 4
             }
         },
@@ -1367,7 +1367,7 @@
                 "likeCount": "20",
                 "commentCount": "0",
                 "favoriteCount": "0",
-                "popularity": 14428.087025358716,
+                "popularity": 14428.148432701864,
                 "trend": 1000,
                 "gain": 0
             }
@@ -1411,7 +1411,7 @@
                 "likeCount": "10",
                 "commentCount": "0",
                 "favoriteCount": "0",
-                "popularity": 12934.093512679357,
+                "popularity": 12934.12421635093,
                 "trend": 999,
                 "gain": 0
             }
@@ -1455,7 +1455,7 @@
                 "likeCount": "13",
                 "commentCount": "2",
                 "favoriteCount": "0",
-                "popularity": 12391.511566483165,
+                "popularity": 12391.551481256212,
                 "trend": 999,
                 "gain": 0
             }
@@ -1499,7 +1499,7 @@
                 "likeCount": "15",
                 "commentCount": "0",
                 "favoriteCount": "0",
-                "popularity": 11831.690269019036,
+                "popularity": 11831.736324526397,
                 "trend": 1000,
                 "gain": 0
             }
@@ -1568,7 +1568,7 @@
                 "likeCount": "26",
                 "commentCount": "0",
                 "favoriteCount": "0",
-                "popularity": 1825.8231329663317,
+                "popularity": 1825.902962512424,
                 "trend": 994,
                 "gain": 1
             }
@@ -1642,7 +1642,7 @@
                 "likeCount": "36",
                 "commentCount": "0",
                 "favoriteCount": "0",
-                "popularity": 3001.31664564569,
+                "popularity": 3001.427178863356,
                 "trend": 999,
                 "gain": 1
             }
@@ -1721,7 +1721,7 @@
                 "likeCount": "7",
                 "commentCount": "1",
                 "favoriteCount": "0",
-                "popularity": 499.37545887555086,
+                "popularity": 499.39695144565263,
                 "trend": 998,
                 "gain": 0
             }
@@ -1789,11 +1789,11 @@
             ],
             "duration": 2395,
             "statistics": {
-                "viewCount": "2910",
+                "viewCount": "2911",
                 "likeCount": "10",
                 "commentCount": "0",
                 "favoriteCount": "0",
-                "popularity": 2244.393512679358,
+                "popularity": 2245.1242163509323,
                 "trend": 999,
                 "gain": 0
             }
@@ -1871,7 +1871,7 @@
                 "likeCount": "27",
                 "commentCount": "2",
                 "favoriteCount": "0",
-                "popularity": 4792.162484234267,
+                "popularity": 4792.245384147517,
                 "trend": 1000,
                 "gain": 0
             }
@@ -1946,7 +1946,7 @@
                 "likeCount": "39",
                 "commentCount": "2",
                 "favoriteCount": "0",
-                "popularity": 2985.8346994494977,
+                "popularity": 2985.9544437686363,
                 "trend": 1000,
                 "gain": 1
             }
@@ -2028,7 +2028,7 @@
                 "likeCount": "13",
                 "commentCount": "0",
                 "favoriteCount": "0",
-                "popularity": 1636.0115664831658,
+                "popularity": 1636.051481256212,
                 "trend": 1000,
                 "gain": 0
             }
@@ -2108,7 +2108,7 @@
                 "likeCount": "12",
                 "commentCount": "1",
                 "favoriteCount": "0",
-                "popularity": 2297.07221521523,
+                "popularity": 2297.109059621119,
                 "trend": 1000,
                 "gain": 0
             }
@@ -2183,7 +2183,7 @@
                 "likeCount": "7",
                 "commentCount": "0",
                 "favoriteCount": "0",
-                "popularity": 310.37545887555086,
+                "popularity": 310.39695144565263,
                 "trend": 996,
                 "gain": 0
             }
@@ -2227,9 +2227,9 @@
                 "likeCount": "13",
                 "commentCount": "2",
                 "favoriteCount": "0",
-                "popularity": 1012.3115664831658,
-                "trend": 1001,
-                "gain": 3
+                "popularity": 1012.351481256212,
+                "trend": 1000,
+                "gain": 2
             }
         },
         {
@@ -2271,8 +2271,8 @@
                 "likeCount": "88",
                 "commentCount": "2",
                 "favoriteCount": "0",
-                "popularity": 5627.462911578354,
-                "trend": 1000,
+                "popularity": 5627.733103888204,
+                "trend": 999,
                 "gain": 0
             }
         },
@@ -2311,13 +2311,13 @@
             "tags": [],
             "duration": 248,
             "statistics": {
-                "viewCount": "11277",
+                "viewCount": "11284",
                 "likeCount": "144",
                 "commentCount": "9",
                 "favoriteCount": "0",
-                "popularity": 10880.36658258276,
+                "popularity": 10885.708715453424,
                 "trend": 1004,
-                "gain": 10
+                "gain": 9
             }
         },
         {
@@ -2371,7 +2371,7 @@
                 "likeCount": "111",
                 "commentCount": "5",
                 "favoriteCount": "0",
-                "popularity": 4726.167990740878,
+                "popularity": 4726.508801495349,
                 "trend": 994,
                 "gain": -3
             }
@@ -2425,11 +2425,11 @@
             ],
             "duration": 500,
             "statistics": {
-                "viewCount": "8063",
+                "viewCount": "8064",
                 "likeCount": "108",
                 "commentCount": "8",
                 "favoriteCount": "0",
-                "popularity": 7883.94993693707,
+                "popularity": 7884.981536590069,
                 "trend": 999,
                 "gain": 0
             }
@@ -2487,11 +2487,11 @@
             ],
             "duration": 312,
             "statistics": {
-                "viewCount": "114422",
-                "likeCount": "2027",
+                "viewCount": "114470",
+                "likeCount": "2028",
                 "commentCount": "75",
                 "favoriteCount": "0",
-                "popularity": 122134.06502010595,
+                "popularity": 122194.63107596908,
                 "trend": 1000,
                 "gain": 5
             }
@@ -2531,11 +2531,11 @@
             "tags": [],
             "duration": 205,
             "statistics": {
-                "viewCount": "13490",
+                "viewCount": "13498",
                 "likeCount": "306",
                 "commentCount": "12",
                 "favoriteCount": "0",
-                "popularity": 15789.241487988365,
+                "popularity": 15795.781020338529,
                 "trend": 1001,
                 "gain": 2
             }
@@ -2582,11 +2582,11 @@
             ],
             "duration": 262,
             "statistics": {
-                "viewCount": "74349",
+                "viewCount": "74383",
                 "likeCount": "1323",
                 "commentCount": "77",
                 "favoriteCount": "0",
-                "popularity": 79482.46172747911,
+                "popularity": 79510.32382322835,
                 "trend": 1000,
                 "gain": 3
             }
@@ -2623,12 +2623,12 @@
             ],
             "duration": 563,
             "statistics": {
-                "viewCount": "1996",
+                "viewCount": "1997",
                 "likeCount": "0",
                 "commentCount": "3",
                 "favoriteCount": "0",
-                "popularity": 1397.1999999999998,
-                "trend": 999,
+                "popularity": 1397.8999999999999,
+                "trend": 1000,
                 "gain": 1
             }
         },
@@ -2674,11 +2674,11 @@
             ],
             "duration": 398,
             "statistics": {
-                "viewCount": "65288",
+                "viewCount": "65292",
                 "likeCount": "1128",
                 "commentCount": "78",
                 "favoriteCount": "0",
-                "popularity": 69095.58823023163,
+                "popularity": 69101.85160438516,
                 "trend": 999,
                 "gain": 1
             }
@@ -2730,11 +2730,11 @@
             ],
             "duration": 454,
             "statistics": {
-                "viewCount": "226922",
-                "likeCount": "3440",
+                "viewCount": "227087",
+                "likeCount": "3442",
                 "commentCount": "146",
                 "favoriteCount": "0",
-                "popularity": 230188.76836169927,
+                "popularity": 230356.31526799093,
                 "trend": 1001,
                 "gain": 8
             }
@@ -2799,11 +2799,11 @@
             ],
             "duration": 826,
             "statistics": {
-                "viewCount": "184401",
+                "viewCount": "184463",
                 "likeCount": "5223",
                 "commentCount": "253",
                 "favoriteCount": "0",
-                "popularity": 237402.33167242887,
+                "popularity": 237461.76820009196,
                 "trend": 1000,
                 "gain": 4
             }
@@ -2854,11 +2854,11 @@
             ],
             "duration": 877,
             "statistics": {
-                "viewCount": "15697",
+                "viewCount": "15696",
                 "likeCount": "146",
                 "commentCount": "19",
                 "favoriteCount": "0",
-                "popularity": 14015.845285118632,
+                "popularity": 14015.59355872361,
                 "trend": 999,
                 "gain": 1
             }
@@ -2903,11 +2903,11 @@
             ],
             "duration": 851,
             "statistics": {
-                "viewCount": "40165",
+                "viewCount": "40166",
                 "likeCount": "655",
                 "commentCount": "19",
                 "favoriteCount": "0",
-                "popularity": 41699.77508049797,
+                "popularity": 41702.48617098607,
                 "trend": 1000,
                 "gain": 1
             }
@@ -2958,11 +2958,11 @@
             ],
             "duration": 1018,
             "statistics": {
-                "viewCount": "4834",
+                "viewCount": "4835",
                 "likeCount": "34",
                 "commentCount": "0",
                 "favoriteCount": "0",
-                "popularity": 4088.937943109818,
+                "popularity": 4089.74233559317,
                 "trend": 999,
                 "gain": 0
             }
@@ -3011,7 +3011,7 @@
                 "likeCount": "148",
                 "commentCount": "10",
                 "favoriteCount": "0",
-                "popularity": 7381.423987654503,
+                "popularity": 7381.878401993799,
                 "trend": 999,
                 "gain": 0
             }
@@ -3055,7 +3055,7 @@
                 "likeCount": "124",
                 "commentCount": "4",
                 "favoriteCount": "0",
-                "popularity": 10840.779557224043,
+                "popularity": 10841.160282751562,
                 "trend": 1006,
                 "gain": 7
             }
@@ -3118,13 +3118,13 @@
             ],
             "duration": 2348,
             "statistics": {
-                "viewCount": "103891",
-                "likeCount": "2490",
-                "commentCount": "113",
+                "viewCount": "103924",
+                "likeCount": "2493",
+                "commentCount": "114",
                 "favoriteCount": "0",
-                "popularity": 124364.68465716024,
+                "popularity": 124457.65713628742,
                 "trend": 1000,
-                "gain": 2
+                "gain": 3
             }
         },
         {
@@ -3204,7 +3204,7 @@
                 "likeCount": "53",
                 "commentCount": "6",
                 "favoriteCount": "0",
-                "popularity": 4094.4856172005993,
+                "popularity": 4094.648346659941,
                 "trend": 1000,
                 "gain": 0
             }
@@ -3255,8 +3255,8 @@
                 "likeCount": "55",
                 "commentCount": "5",
                 "favoriteCount": "0",
-                "popularity": 3939.9643197364708,
-                "trend": 1000,
+                "popularity": 3940.1331899301276,
+                "trend": 999,
                 "gain": 0
             }
         },
@@ -3300,11 +3300,11 @@
             ],
             "duration": 1055,
             "statistics": {
-                "viewCount": "64403",
+                "viewCount": "64405",
                 "likeCount": "1010",
                 "commentCount": "146",
                 "favoriteCount": "0",
-                "popularity": 66028.8447806152,
+                "popularity": 66033.34585144417,
                 "trend": 999,
                 "gain": 0
             }
@@ -3376,12 +3376,12 @@
             ],
             "duration": 204,
             "statistics": {
-                "viewCount": "21572",
+                "viewCount": "21597",
                 "likeCount": "410",
                 "commentCount": "15",
                 "favoriteCount": "0",
-                "popularity": 23603.534019853694,
-                "trend": 998,
+                "popularity": 23622.292870388228,
+                "trend": 999,
                 "gain": 3
             }
         },
@@ -3449,11 +3449,11 @@
             ],
             "duration": 198,
             "statistics": {
-                "viewCount": "13034",
+                "viewCount": "13050",
                 "likeCount": "273",
                 "commentCount": "13",
                 "favoriteCount": "0",
-                "popularity": 14785.642896146483,
+                "popularity": 14797.681106380453,
                 "trend": 1001,
                 "gain": 9
             }
@@ -3520,11 +3520,11 @@
             ],
             "duration": 1494,
             "statistics": {
-                "viewCount": "82385",
+                "viewCount": "82411",
                 "likeCount": "2119",
                 "commentCount": "129",
                 "favoriteCount": "0",
-                "popularity": 101616.18533675603,
+                "popularity": 101640.89144476256,
                 "trend": 1000,
                 "gain": 3
             }
@@ -3596,13 +3596,13 @@
             ],
             "duration": 1936,
             "statistics": {
-                "viewCount": "3513",
+                "viewCount": "3528",
                 "likeCount": "77",
                 "commentCount": "8",
                 "favoriteCount": "0",
-                "popularity": 4056.0300476310595,
-                "trend": -23480,
-                "gain": 100
+                "popularity": 4066.766465902179,
+                "trend": -233,
+                "gain": 86
             }
         },
         {
@@ -3645,13 +3645,13 @@
             "tags": [],
             "duration": 243,
             "statistics": {
-                "viewCount": "31054",
+                "viewCount": "31068",
                 "likeCount": "336",
                 "commentCount": "20",
                 "favoriteCount": "0",
-                "popularity": 28706.22202602644,
-                "trend": 786,
-                "gain": 14
+                "popularity": 28717.053669391324,
+                "trend": 784,
+                "gain": 11
             }
         },
         {
@@ -3713,7 +3713,7 @@
                 "likeCount": "16",
                 "commentCount": "3",
                 "favoriteCount": "0",
-                "popularity": 1057.0296202869733,
+                "popularity": 1057.0787461614916,
                 "trend": 999,
                 "gain": 0
             }
@@ -3780,7 +3780,7 @@
                 "likeCount": "47",
                 "commentCount": "0",
                 "favoriteCount": "0",
-                "popularity": 2155.649509592984,
+                "popularity": 2155.793816849382,
                 "trend": 1000,
                 "gain": 0
             }
@@ -3833,7 +3833,7 @@
                 "likeCount": "12",
                 "commentCount": "3",
                 "favoriteCount": "0",
-                "popularity": 385.37221521523,
+                "popularity": 385.4090596211188,
                 "trend": 1000,
                 "gain": 0
             }
@@ -3877,7 +3877,7 @@
                 "likeCount": "1",
                 "commentCount": "0",
                 "favoriteCount": "0",
-                "popularity": 66.93935126793583,
+                "popularity": 66.94242163509323,
                 "trend": 1000,
                 "gain": 0
             }
@@ -3931,7 +3931,7 @@
                 "likeCount": "5",
                 "commentCount": "0",
                 "favoriteCount": "0",
-                "popularity": 238.09675633967916,
+                "popularity": 238.11210817546615,
                 "trend": 1000,
                 "gain": 0
             }
@@ -3987,7 +3987,7 @@
                 "likeCount": "6",
                 "commentCount": "0",
                 "favoriteCount": "0",
-                "popularity": 179.736107607615,
+                "popularity": 179.7545298105594,
                 "trend": 1000,
                 "gain": 0
             }
@@ -4040,7 +4040,7 @@
                 "likeCount": "14",
                 "commentCount": "0",
                 "favoriteCount": "0",
-                "popularity": 493.35091775110175,
+                "popularity": 493.3939028913053,
                 "trend": 998,
                 "gain": 0
             }
@@ -4084,7 +4084,7 @@
                 "likeCount": "14",
                 "commentCount": "4",
                 "favoriteCount": "0",
-                "popularity": 470.95091775110177,
+                "popularity": 470.9939028913053,
                 "trend": 1000,
                 "gain": 0
             }
@@ -4137,7 +4137,7 @@
                 "likeCount": "3",
                 "commentCount": "1",
                 "favoriteCount": "0",
-                "popularity": 160.91805380380748,
+                "popularity": 160.92726490527969,
                 "trend": 1008,
                 "gain": 8
             }
@@ -4185,7 +4185,7 @@
                 "likeCount": "14",
                 "commentCount": "5",
                 "favoriteCount": "0",
-                "popularity": 1067.3509177511019,
+                "popularity": 1067.3939028913053,
                 "trend": 1000,
                 "gain": 0
             }
@@ -4229,7 +4229,7 @@
                 "likeCount": "3",
                 "commentCount": "0",
                 "favoriteCount": "0",
-                "popularity": 97.2180538038075,
+                "popularity": 97.2272649052797,
                 "trend": 1000,
                 "gain": 0
             }
@@ -4281,7 +4281,7 @@
                 "likeCount": "9",
                 "commentCount": "1",
                 "favoriteCount": "0",
-                "popularity": 420.45416141142255,
+                "popularity": 420.4817947158391,
                 "trend": 999,
                 "gain": 0
             }
@@ -4325,7 +4325,7 @@
                 "likeCount": "10",
                 "commentCount": "0",
                 "favoriteCount": "0",
-                "popularity": 2609.0935126793584,
+                "popularity": 2609.1242163509323,
                 "trend": 1000,
                 "gain": 0
             }
@@ -4364,7 +4364,7 @@
                 "likeCount": "23",
                 "commentCount": "2",
                 "favoriteCount": "0",
-                "popularity": 1426.2050791625243,
+                "popularity": 1426.2756976071444,
                 "trend": 999,
                 "gain": 0
             }
@@ -4435,7 +4435,7 @@
                 "likeCount": "74",
                 "commentCount": "0",
                 "favoriteCount": "0",
-                "popularity": 3099.2119938272517,
+                "popularity": 3099.4392009968997,
                 "trend": 999,
                 "gain": 0
             }
@@ -4479,7 +4479,7 @@
                 "likeCount": "21",
                 "commentCount": "0",
                 "favoriteCount": "0",
-                "popularity": 1365.1263766266525,
+                "popularity": 1365.1908543369577,
                 "trend": 999,
                 "gain": 0
             }
@@ -4523,7 +4523,7 @@
                 "likeCount": "145",
                 "commentCount": "5",
                 "favoriteCount": "0",
-                "popularity": 9328.205933850697,
+                "popularity": 9328.65113708852,
                 "trend": 999,
                 "gain": 1
             }
@@ -4595,12 +4595,12 @@
             ],
             "duration": 343,
             "statistics": {
-                "viewCount": "11084",
+                "viewCount": "11085",
                 "likeCount": "145",
                 "commentCount": "6",
                 "favoriteCount": "0",
-                "popularity": 10766.005933850696,
-                "trend": 1000,
+                "popularity": 10767.151137088518,
+                "trend": 999,
                 "gain": 1
             }
         },
@@ -4639,12 +4639,12 @@
             "tags": [],
             "duration": 327,
             "statistics": {
-                "viewCount": "8792",
+                "viewCount": "8798",
                 "likeCount": "188",
                 "commentCount": "11",
                 "favoriteCount": "0",
-                "popularity": 10053.398038371937,
-                "trend": 996,
+                "popularity": 10058.175267397528,
+                "trend": 997,
                 "gain": 5
             }
         },
@@ -4719,7 +4719,7 @@
                 "likeCount": "127",
                 "commentCount": "5",
                 "favoriteCount": "0",
-                "popularity": 9333.597611027852,
+                "popularity": 9333.987547656841,
                 "trend": 999,
                 "gain": 0
             }
@@ -4793,7 +4793,7 @@
                 "likeCount": "332",
                 "commentCount": "12",
                 "favoriteCount": "0",
-                "popularity": 15749.564620954698,
+                "popularity": 15750.583982850952,
                 "trend": 999,
                 "gain": 0
             }
@@ -4864,8 +4864,8 @@
                 "likeCount": "135",
                 "commentCount": "1",
                 "favoriteCount": "0",
-                "popularity": 5615.912421171338,
-                "trend": 994,
+                "popularity": 5616.326920737587,
+                "trend": 995,
                 "gain": -4
             }
         },
@@ -4940,8 +4940,8 @@
                 "likeCount": "77",
                 "commentCount": "0",
                 "favoriteCount": "0",
-                "popularity": 2902.430047631059,
-                "trend": 1002,
+                "popularity": 2902.666465902179,
+                "trend": 1001,
                 "gain": 0
             }
         },
@@ -5012,12 +5012,12 @@
             ],
             "duration": 345,
             "statistics": {
-                "viewCount": "1106",
+                "viewCount": "1107",
                 "likeCount": "83",
                 "commentCount": "2",
                 "favoriteCount": "0",
-                "popularity": 2495.5661552386746,
-                "trend": 999,
+                "popularity": 2496.5209957127386,
+                "trend": 1000,
                 "gain": 0
             }
         },
@@ -5072,7 +5072,7 @@
                 "likeCount": "104",
                 "commentCount": "4",
                 "favoriteCount": "0",
-                "popularity": 4305.192531865327,
+                "popularity": 4305.511850049696,
                 "trend": 999,
                 "gain": 0
             }
@@ -5142,13 +5142,13 @@
             ],
             "duration": 399,
             "statistics": {
-                "viewCount": "1914",
+                "viewCount": "1919",
                 "likeCount": "27",
                 "commentCount": "3",
                 "favoriteCount": "0",
-                "popularity": 1899.7624842342675,
-                "trend": 1019,
-                "gain": 31
+                "popularity": 1903.3453841475173,
+                "trend": 1020,
+                "gain": 32
             }
         },
         {
@@ -5190,7 +5190,7 @@
                 "likeCount": "57",
                 "commentCount": "8",
                 "favoriteCount": "0",
-                "popularity": 4947.443022272342,
+                "popularity": 4947.618033200314,
                 "trend": 999,
                 "gain": 0
             }
@@ -5234,7 +5234,7 @@
                 "likeCount": "17",
                 "commentCount": "0",
                 "favoriteCount": "0",
-                "popularity": 1487.268971554909,
+                "popularity": 1487.3211677965849,
                 "trend": 999,
                 "gain": 0
             }
@@ -5278,7 +5278,7 @@
                 "likeCount": "13",
                 "commentCount": "2",
                 "favoriteCount": "0",
-                "popularity": 2239.411566483166,
+                "popularity": 2239.451481256212,
                 "trend": 1000,
                 "gain": 0
             }
@@ -5322,7 +5322,7 @@
                 "likeCount": "17",
                 "commentCount": "0",
                 "favoriteCount": "0",
-                "popularity": 1395.5689715549092,
+                "popularity": 1395.621167796585,
                 "trend": 1000,
                 "gain": 0
             }
@@ -5366,11 +5366,11 @@
             ],
             "duration": 444,
             "statistics": {
-                "viewCount": "21897",
+                "viewCount": "21901",
                 "likeCount": "1099",
                 "commentCount": "34",
                 "favoriteCount": "0",
-                "popularity": 38120.447043461485,
+                "popularity": 38126.621376967465,
                 "trend": 1000,
                 "gain": 4
             }
@@ -5426,7 +5426,7 @@
                 "likeCount": "42",
                 "commentCount": "2",
                 "favoriteCount": "0",
-                "popularity": 2309.552753253305,
+                "popularity": 2309.6817086739156,
                 "trend": 997,
                 "gain": 0
             }
@@ -5466,13 +5466,13 @@
             "tags": [],
             "duration": 386,
             "statistics": {
-                "viewCount": "7099558",
-                "likeCount": "88058",
-                "commentCount": "6123",
+                "viewCount": "7102297",
+                "likeCount": "88079",
+                "commentCount": "6126",
                 "favoriteCount": "0",
-                "popularity": 6795956.393951894,
-                "trend": 1001,
-                "gain": 7
+                "popularity": 6798579.655197376,
+                "trend": 1000,
+                "gain": 6
             }
         },
         {
@@ -5510,12 +5510,12 @@
             "tags": [],
             "duration": 5352,
             "statistics": {
-                "viewCount": "170275",
+                "viewCount": "170419",
                 "likeCount": "2891",
                 "commentCount": "147",
                 "favoriteCount": "0",
-                "popularity": 179149.9645156025,
-                "trend": 1002,
+                "popularity": 179259.64094705452,
+                "trend": 1001,
                 "gain": 9
             }
         },
@@ -5556,13 +5556,13 @@
             ],
             "duration": 6343,
             "statistics": {
-                "viewCount": "17830",
+                "viewCount": "17839",
                 "likeCount": "293",
                 "commentCount": "35",
                 "favoriteCount": "0",
-                "popularity": 18557.6299215052,
-                "trend": 989,
-                "gain": 6
+                "popularity": 18564.82953908232,
+                "trend": 988,
+                "gain": 5
             }
         },
         {
@@ -5604,7 +5604,7 @@
                 "likeCount": "28",
                 "commentCount": "3",
                 "favoriteCount": "0",
-                "popularity": 2006.6018355022034,
+                "popularity": 2006.6878057826104,
                 "trend": 999,
                 "gain": 1
             }
@@ -5648,7 +5648,7 @@
                 "likeCount": "19",
                 "commentCount": "7",
                 "favoriteCount": "0",
-                "popularity": 993.247674090781,
+                "popularity": 993.3060110667714,
                 "trend": 999,
                 "gain": 1
             }
@@ -5715,11 +5715,11 @@
             ],
             "duration": 192,
             "statistics": {
-                "viewCount": "1676",
+                "viewCount": "1677",
                 "likeCount": "50",
                 "commentCount": "2",
                 "favoriteCount": "0",
-                "popularity": 2210.1675633967916,
+                "popularity": 2211.0210817546617,
                 "trend": 999,
                 "gain": 0
             }
@@ -5777,13 +5777,13 @@
             ],
             "duration": 683,
             "statistics": {
-                "viewCount": "25250",
+                "viewCount": "25281",
                 "likeCount": "902",
                 "commentCount": "31",
                 "favoriteCount": "0",
-                "popularity": 36381.89484367812,
-                "trend": 996,
-                "gain": 14
+                "popularity": 36406.364314854094,
+                "trend": 995,
+                "gain": 13
             }
         }
     ]
