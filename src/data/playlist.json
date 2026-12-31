@@ -1,5 +1,5 @@
 {
-    "updatedAt": 1798637619398,
+    "updatedAt": 1798724935443,
     "count": 23,
     "playlists": [
         {
@@ -728,32 +728,32 @@
             "description": "All Uploads - Live is better | A celebration of live music appreciation.",
             "thumbnails": {
                 "default": {
-                    "url": "https://i.ytimg.com/vi/S7djSd4sZYw/default.jpg",
+                    "url": "https://i.ytimg.com/vi/RLVgkfvmyAQ/default.jpg",
                     "width": 120,
                     "height": 90
                 },
                 "medium": {
-                    "url": "https://i.ytimg.com/vi/S7djSd4sZYw/mqdefault.jpg",
+                    "url": "https://i.ytimg.com/vi/RLVgkfvmyAQ/mqdefault.jpg",
                     "width": 320,
                     "height": 180
                 },
                 "high": {
-                    "url": "https://i.ytimg.com/vi/S7djSd4sZYw/hqdefault.jpg",
+                    "url": "https://i.ytimg.com/vi/RLVgkfvmyAQ/hqdefault.jpg",
                     "width": 480,
                     "height": 360
                 },
                 "standard": {
-                    "url": "https://i.ytimg.com/vi/S7djSd4sZYw/sddefault.jpg",
+                    "url": "https://i.ytimg.com/vi/RLVgkfvmyAQ/sddefault.jpg",
                     "width": 640,
                     "height": 480
                 },
                 "maxres": {
-                    "url": "https://i.ytimg.com/vi/S7djSd4sZYw/maxresdefault.jpg",
+                    "url": "https://i.ytimg.com/vi/RLVgkfvmyAQ/maxresdefault.jpg",
                     "width": 1280,
                     "height": 720
                 },
                 "fhd": {
-                    "url": "https://i.ytimg.com/vi/S7djSd4sZYw/fhddefault.jpg",
+                    "url": "https://i.ytimg.com/vi/RLVgkfvmyAQ/fhddefault.jpg",
                     "width": 1920,
                     "height": 1080
                 }
@@ -761,6 +761,7 @@
             "publishedAt": "2021-02-22T10:19:56.926499Z",
             "isPrivate": false,
             "videoIds": [
+                "RLVgkfvmyAQ",
                 "S7djSd4sZYw",
                 "OVGSW08ZSN4",
                 "3BjHMLNzuhY",
@@ -1907,7 +1908,8 @@
                 "4iOwrDPflTc",
                 "OG9c7Q5J0W4",
                 "SR2IwKvyvu4",
-                "oD70rp4k030"
+                "oD70rp4k030",
+                "RLVgkfvmyAQ"
             ]
         },
         {
